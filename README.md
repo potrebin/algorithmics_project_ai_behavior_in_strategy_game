@@ -2,7 +2,7 @@
 
 Author: Andrei Potrebin
 
-## Expansion examples - seed 1000
+## AI behavior by strategy - demonstrations - seed 1000
 
 Strategy 1: Naive
 
